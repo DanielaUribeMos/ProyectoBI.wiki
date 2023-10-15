@@ -1,1 +1,1 @@
-Welcome to the ProyectoBI wiki!
+[Informe](https://github.com/DanielaUribeMos/ProyectoBI/blob/main/Proyecto1BI.pdf)
