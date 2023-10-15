@@ -1,1 +1,1 @@
-Csv con datos para entendimiento y preparación
+[Csv con datos para entendimiento y preparación](https://github.com/DanielaUribeMos/ProyectoBI/blob/main/datosIniciales.csv)
