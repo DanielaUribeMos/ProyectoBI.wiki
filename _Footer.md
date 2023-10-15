@@ -1,1 +1,1 @@
-[Notebook] (files/Proyecto1.ipynb)
+[Notebook] (files/Proyecto1.ipynb "Proyecto1")
