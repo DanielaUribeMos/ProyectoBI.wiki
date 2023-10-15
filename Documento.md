@@ -1,1 +1,1 @@
-Informe del proyecto
+[Informe](https://github.com/DanielaUribeMos/ProyectoBI/blob/main/Proyecto1BI.pdf)
