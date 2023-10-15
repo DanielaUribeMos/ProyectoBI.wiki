@@ -1,1 +1,1 @@
-[Ensayo](Proyecto1BI.pdf)
+[Informe](Proyecto1BI.pdf)
