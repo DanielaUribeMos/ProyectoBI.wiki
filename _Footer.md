@@ -1,3 +1,3 @@
 [Notebook](files/Proyecto1.ipynb)
 
-[Doc](Proyecto1BI)
+[Doc](files/Proyecto1BI)
